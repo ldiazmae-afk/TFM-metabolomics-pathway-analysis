@@ -4,6 +4,7 @@ Repositorio asociado al Trabajo de Fin de Máster sobre métodos de análisis de
 
 Contenido del repositorio
 
+
 Este repositorio incluye:
 
 •	Scripts en R para el análisis diferencial de metabolitos.
@@ -16,11 +17,13 @@ Este repositorio incluye:
 
 •	Generación de visualizaciones y gráficos.
 
+
 Dataset utilizado
 
 •	Metabolomics Workbench
 
 •	Dataset: ST000291
+
 
 Librerías principales utilizadas
 
@@ -38,9 +41,11 @@ Librerías principales utilizadas
 
 •	tidyr
 
+
 Objetivo del trabajo
 
 Evaluar y comparar distintos métodos de pathway enrichment analysis aplicados a datos metabolómicos obtenidos mediante LC-MS.
+
 
 Autor
 
